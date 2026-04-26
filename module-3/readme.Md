@@ -30,7 +30,20 @@ npm i ts-node-dev --save-dev
 */
 
 
+```
+bash
 
+npm run dev
+     ↓
+nodemon চালু হয়
+     ↓
+src folder watch করে
+     ↓
+ts-node দিয়ে server.ts run করে
+     ↓
+যখনই code change হয় → আবার auto restart
+
+```
 
 
 
